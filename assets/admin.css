@@ -1,0 +1,96 @@
+.wrap.couponscope {
+	--cs-ink:#111827;
+	--cs-line:#e5e7eb;
+	--cs-shadow:0 1px 2px rgb(17 24 39 / 4%);
+	max-width:none;
+	margin:16px 20px 32px 0;
+	background:#f6f7f9;
+	color:var(--cs-ink);
+	border:1px solid var(--cs-line);
+	border-radius:14px;
+	box-shadow:var(--cs-shadow);
+	font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+	-webkit-font-smoothing:antialiased;
+}
+.couponscope, .couponscope * {box-sizing:border-box}
+.couponscope [hidden] {display:none!important}
+.couponscope .cs-header {display:flex;align-items:center;gap:7px}
+.couponscope .cs-header {background:white;border-bottom:1px solid var(--cs-line);padding:0 24px}
+.couponscope .cs-header {padding-block:18px;gap:12px;border-radius:14px 14px 0 0;flex-wrap:wrap}
+.couponscope svg {width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.couponscope .cs-mark {display:grid;place-items:center;background:var(--cs-ink);color:white;width:34px;height:34px;border-radius:9px}
+.couponscope .cs-mark svg {width:20px;height:20px}
+.wrap.couponscope h1 {margin:0;padding:0;font-size:18px;line-height:1.25;letter-spacing:-.4px;font-weight:650;color:inherit}
+.couponscope p {color:#4b5563;line-height:1.6}
+.couponscope .cs-header p {margin:0;font-size:12px}
+.couponscope form {padding:24px;margin:0}
+.couponscope section {background:white;padding:24px;border:1px solid var(--cs-line);border-radius:12px;box-shadow:var(--cs-shadow)}
+.couponscope section+section,.couponscope .cs-alert+section {margin-top:18px}
+.couponscope h2 {margin:0 0 16px;font-size:16px;line-height:1.4;color:inherit}
+.couponscope .button,.couponscope .select2-container .select2-selection--single,.couponscope input:not([type=checkbox]) {background:white;border:1px solid #d1d5db;border-radius:8px;color:var(--cs-ink);box-shadow:var(--cs-shadow);font:inherit}
+.couponscope .button {padding:0 15px;font-weight:600}
+.couponscope .button:hover {border-color:#9ca3af;background:#f9fafb;color:var(--cs-ink)}
+.couponscope .button.button-primary {color:white;background:var(--cs-ink);border-color:var(--cs-ink)}
+.couponscope .button.button-primary:hover {background:#374151}
+.couponscope .cs-controls a,.couponscope .cs-code {color:var(--cs-ink);font-weight:500}
+.couponscope section p:last-child {margin-bottom:0}
+.couponscope .cs-row,.couponscope .cs-metrics {display:grid;align-items:end;gap:14px;margin:14px 0;grid-template-columns:minmax(0,1fr) 115px 180px auto}
+.couponscope .cs-controls a {line-height:38px}
+.couponscope .cs-product,.couponscope label {font-weight:600;display:block}
+.couponscope input:not([type=checkbox]),.couponscope select:not(.select2-hidden-accessible),.couponscope .select2-container {display:block;width:100%!important;max-width:none;margin:6px 0 0;font-weight:400}
+.couponscope input:not([type=checkbox]),.couponscope .button,.couponscope .select2-selection--single {min-height:38px;border-radius:8px}
+.couponscope .select2-container .select2-selection--single .select2-selection__rendered {line-height:36px}
+.couponscope .cs-remove {font-size:20px}
+.couponscope .cs-metrics {grid-template-columns:repeat(4,1fr);background:#111827;color:#e5e7eb;border-radius:9px;padding:20px}
+.couponscope .cs-metrics strong {display:block;color:white;font-size:23px;line-height:1.6}
+.couponscope .cs-alert {background:#fff3de;border-left:4px solid #bc620c;padding:12px;color:#703a04}
+.couponscope .cs-scroll {overflow:auto;margin-bottom:12px}
+.couponscope .widefat {border-color:#e5e7eb;border-radius:8px;min-width:580px}
+.couponscope .widefat thead th {font-weight:600;background:#f9fafb}
+.couponscope .widefat .cs-loss>* {background:#fff0eb;color:#a13010}
+@media(max-width:800px) {
+	.wrap.couponscope {margin-inline-end:10px}
+	.couponscope .cs-header,.couponscope form {padding:14px}
+	.couponscope .cs-row>*,.couponscope .cs-metrics>* {min-width:0;overflow-wrap:anywhere}
+	.couponscope section {padding:16px}
+	.couponscope .cs-row {border-bottom:1px solid #dde5ea;padding-bottom:12px}
+}
+.couponscope h2 {display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.couponscope h2+p {margin-top:0}
+.couponscope .cs-step {display:grid;place-items:center;color:white;background:var(--cs-ink);border-radius:50%;width:24px;height:24px;font-size:13px}
+.couponscope .cs-controls {display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-top:18px;padding-top:18px;border-top:1px solid var(--cs-line)}
+.couponscope .cs-controls p {flex:1 1 300px;margin:0;font-size:12px}
+.couponscope summary {cursor:pointer;font-weight:600;width:fit-content;margin-top:14px}
+.couponscope .cs-code {text-decoration:underline;text-underline-offset:3px}
+.couponscope :is(button,a,summary):focus-visible {outline:2px solid #475569;outline-offset:3px;box-shadow:none}
+.couponscope input:not([type=checkbox]):focus,
+.couponscope .select2-container .select2-selection--single:is(:focus,:focus-visible),
+.couponscope .cs-row .select2-container:is(.select2-container--open,.select2-container--focus) .select2-selection.select2-selection--single {
+	border-color:#475569!important;box-shadow:0 0 0 2px #11182712!important;outline:none!important;
+}
+/* WooCommerce attaches the open product search directly to the document body. */
+body:has(.couponscope .cs-row .select2-container--open)>.select2-container .select2-dropdown {
+	border:1px solid #64748b;border-radius:8px;box-shadow:0 6px 18px #11182714;overflow:hidden;
+}
+body:has(.couponscope .cs-row .select2-container--open)>.select2-container .select2-search__field:focus {
+	border:1px solid #64748b;outline:none;box-shadow:none;border-radius:5px;
+}
+body:has(.couponscope .cs-row .select2-container--open)>.select2-container .select2-results__option--highlighted {
+	color:white;background:#1f2937;
+}
+@media(max-width:800px) {
+	.couponscope .cs-row,.couponscope .cs-metrics {grid-template-columns:1fr 1fr}
+	.couponscope .cs-row .cs-product {grid-column:1/-1}
+}
+
+.couponscope .cs-product {min-width:0}
+.couponscope .cs-product select.select2-hidden-accessible {display:none!important}
+.couponscope .cs-product>span:first-child {cursor:pointer}
+.couponscope .cs-intro {margin:0 0 20px}
+.couponscope .cs-intro h2 {font-size:19px;letter-spacing:-.3px;margin:0 0 4px}
+.couponscope .cs-intro p,.couponscope .cs-pro p {margin:0}
+.couponscope .cs-pro {margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:20px 24px;border:1px solid var(--cs-line);background:white;border-radius:12px}
+.couponscope .cs-pro>div {flex:1 1 500px}
+.couponscope .cs-pro h2 {font-size:15px;margin:0 0 6px}
+.couponscope .cs-pro h2 span {padding:2px 9px;background:var(--cs-ink);color:white;border-radius:99px;font-size:12px}
+.couponscope .cs-pro .button {display:inline-flex;align-items:center}
